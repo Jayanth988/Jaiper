@@ -1,0 +1,12 @@
+USER_ROLES = [
+    "CUSTOMER",
+    "PROVIDER",
+    "ADMIN"
+]
+
+BOOKING_STATUS = [
+    "PENDING",
+    "CONFIRMED",
+    "COMPLETED",
+    "CANCELLED"
+]

@@ -1,0 +1,12 @@
+description: "Skill & Service Marketplace Platform | FastAPI + SQLAlchemy + JWT Authentication"
+topics:
+  - python
+  - fastapi
+  - backend
+  - rest-api
+  - sqlalchemy
+  - sqlite
+  - jwt
+  - pydantic
+  - marketplace
+  - api-development
